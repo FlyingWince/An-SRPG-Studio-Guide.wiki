@@ -6,6 +6,7 @@
 
 先致敬我们的群主--月光大佬！
 
+![](https://github.com/FlyingWince/An-SRPG-Studio-Guide/blob/main/01.jpg)
 
 
 1年前--我连ss怎么设置过关都不知道--货真价实的萌新
